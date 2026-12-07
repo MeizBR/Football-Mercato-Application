@@ -75,13 +75,14 @@ function ClubsList() {
         <div key={p._id} class="card mb-3" style={{width: "95%"}}>
             <div class="row g-0">
                 <div class="col-md-4">
-                <img src="/images/top-5.webp" class="img-fluid rounded-start" alt="player image" style={{width: "60%", height: "100%", border: "2px solid crimson"}} />
+                <img src="/images/top-55.webp" class="img-fluid rounded-start" alt="player image" style={{width: "60%", height: "100%", border: "2px solid crimson"}} />
                 </div>
                 <div class="col-md-8">
                     <div class="card-body">
                         <h5 class="card-title datatype-style"><span style={{color: "crimson"}}>Team: </span>{p.club_name}</h5>
                         <hr />
-                        <h5 class="card-title datatype-style"><span style={{color: "crimson"}}>˖ ᡣ𐭩 ⊹ ࣪  ౨ৎ˚₊ ¸„.-•~¹°”ˆ˜¨ 𝙛𝙤𝙤𝙩𝙗𝙖𝙡𝙡 ¨˜ˆ”°¹~•-.„¸ ♜🍭  ｍｅιŕ𝓩𝐢𝓞  ♠💚</span></h5>
+                        <h5 class="card-title datatype-style"><span style={{color: "crimson"}}>˖ ᡣ𐭩 ⊹ ࣪  ౨ৎ˚₊ ¸„.-•~¹°”ˆ˜¨ football ¨˜ˆ”°¹~•-.„¸ ♜🍭  meirizio  ♠💚</span></h5>
+                        <h5 class="card-title datatype-style"><span style={{color: "crimson"}}>˖ ᡣ𐭩 ⊹ ࣪  ౨ৎ˚₊ ¸„.-•~¹°”ˆ˜¨ mercato ¨˜ˆ”°¹~•-.„¸ ♜🍭  transfers  ♠💚</span></h5>
                     </div>
                 </div>
             </div>

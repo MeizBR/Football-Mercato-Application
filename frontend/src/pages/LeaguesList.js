@@ -17,7 +17,7 @@ const leaguesData = [
     name: "Premier League",
     country: "England",
     image:
-      "https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&auto=format&fit=crop",
+      "https://static.vecteezy.com/system/resources/previews/015/863/623/non_2x/england-premier-league-logo-on-transparent-background-free-vector.jpg",
     description:
       "The Premier League is one of the most competitive and popular football leagues in the world, featuring legendary clubs and world-class players.",
     clubs: [
@@ -34,7 +34,7 @@ const leaguesData = [
     name: "La Liga",
     country: "Spain",
     image:
-      "https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop",
+      "https://crystalpng.com/wp-content/uploads/2023/06/La-liga-new-logo-red.png",
     description:
       "La Liga is known for technical football, tactical brilliance, and iconic clubs such as Real Madrid and Barcelona.",
     clubs: [
@@ -50,7 +50,7 @@ const leaguesData = [
     name: "Serie A",
     country: "Italy",
     image:
-      "https://images.unsplash.com/photo-1518604666860-9ed391f76460?q=80&w=1200&auto=format&fit=crop",
+      "https://www.soccerbible.com/media/93701/1-serie-a-logo-new.jpg",
     description:
       "Serie A combines tactical discipline with passionate football culture and historic rivalries.",
     clubs: ["Inter", "Juventus", "Milan", "Napoli", "Roma", "Lazio"],
@@ -60,7 +60,7 @@ const leaguesData = [
     name: "Bundesliga",
     country: "Germany",
     image:
-      "https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1200&auto=format&fit=crop",
+      "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Bundesliga_logo_%282017%29.svg/1280px-Bundesliga_logo_%282017%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     description:
       "The Bundesliga is famous for its attacking football, fan atmosphere, and high-scoring matches.",
     clubs: [
@@ -76,7 +76,7 @@ const leaguesData = [
     name: "Ligue 1",
     country: "France",
     image:
-      "https://images.unsplash.com/photo-1508098682722-e99c643e7485?q=80&w=1200&auto=format&fit=crop",
+      "https://www.lfp.fr/_next/image?url=https%3A%2F%2Fwww.lfp.fr%2Fassets%2FLFP_REVEAL_WEB_LFP_MOBILE_1280x1600_993ede15db.jpg&w=3840&q=75",
     description:
       "Ligue 1 is home to emerging talents and elite football clubs with strong youth development.",
     clubs: ["PSG", "Marseille", "Lyon", "Monaco", "Lille"],
@@ -86,7 +86,7 @@ const leaguesData = [
     name: "Eredivisie",
     country: "Netherlands",
     image:
-      "https://images.unsplash.com/photo-1486286701208-1d58e9338013?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYxcOq-PUEMjMn3uzbGxcIQUP8l2NiNAXg4cbQQy0E7Kb4VChjmTuEQg&s=10",
     description:
       "The Eredivisie is recognized for developing young talents and promoting attacking football.",
     clubs: ["Ajax", "PSV", "Feyenoord", "AZ Alkmaar"],
@@ -96,7 +96,7 @@ const leaguesData = [
     name: "Liga NOS",
     country: "Portugal",
     image:
-      "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?q=80&w=1200&auto=format&fit=crop",
+      "https://upload.wikimedia.org/wikipedia/uk/0/0e/Liga_NOS_logo.png?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
     description:
       "Portugal’s top league is famous for technical players and producing future global stars.",
     clubs: ["Benfica", "Porto", "Sporting CP", "Braga"],
@@ -106,7 +106,7 @@ const leaguesData = [
     name: "Süper Lig",
     country: "Turkey",
     image:
-      "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0u_ivqjKTPPDmLgtXvXhZu5TKWIQHd6knoP-ZYq577w&s=10",
     description:
       "The Turkish Süper Lig delivers intense rivalries and electric atmospheres across stadiums.",
     clubs: [
@@ -121,7 +121,7 @@ const leaguesData = [
     name: "Jupiler Pro League",
     country: "Belgium",
     image:
-      "https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=1200&auto=format&fit=crop",
+      "https://i.pinimg.com/736x/3a/c0/ac/3ac0ac1f8b6d7d968f65df4709e56c80.jpg",
     description:
       "Belgium’s top division is known for discovering and developing elite young players.",
     clubs: ["Club Brugge", "Anderlecht", "Genk", "Gent"],
@@ -131,7 +131,7 @@ const leaguesData = [
     name: "Allsvenskan",
     country: "Sweden",
     image:
-      "https://images.unsplash.com/photo-1508098682722-e99c643e7485?q=80&w=1200&auto=format&fit=crop",
+      "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Allsvenskan_logo.svg/960px-Allsvenskan_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     description:
       "Sweden’s top football division offers exciting local rivalries and passionate supporters.",
     clubs: ["Malmö FF", "AIK", "Djurgårdens IF", "Hammarby"],
@@ -141,7 +141,7 @@ const leaguesData = [
     name: "Eliteserien",
     country: "Norway",
     image:
-      "https://images.unsplash.com/photo-1459865264687-595d652de67e?q=80&w=1200&auto=format&fit=crop",
+      "https://www.kickalgor.com/wp-content/uploads/2018/02/Norway.jpg",
     description:
       "Norway’s premier league features energetic football and strong Scandinavian talent.",
     clubs: ["Bodø/Glimt", "Molde", "Rosenborg", "Brann"],
@@ -151,7 +151,7 @@ const leaguesData = [
     name: "Swiss Super League",
     country: "Switzerland",
     image:
-      "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRowQHF_SdJeHvfagf-l8FLEISU7M1hF4oqwkPoK01r0MHsxjdVIxEQ5dVT&s=10",
     description:
       "The Swiss Super League mixes experienced clubs with exciting emerging players.",
     clubs: ["Young Boys", "Basel", "Zurich", "Lugano"],
@@ -161,7 +161,7 @@ const leaguesData = [
     name: "Danish Superliga",
     country: "Denmark",
     image:
-      "https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVq-6APpQpfAfC4mVd7un1Xz2td5zdPBiMZwsdXjP0MF9exldchYJITNA&s=10",
     description:
       "Denmark’s Superliga is competitive, fast-paced, and known for developing Scandinavian talent.",
     clubs: ["Copenhagen", "Midtjylland", "Brøndby", "Nordsjælland"],

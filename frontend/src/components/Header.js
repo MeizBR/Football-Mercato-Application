@@ -27,9 +27,9 @@ function Header() {
         </div>
       </nav>
 
-      <div>
-        <img className="hero-image" src="/images/meirizio.webp" alt="Logo" width={1200} height={500}/>
-      </div>
+      {/* <div>
+        <img className="hero-image" src="/images/meirizio.webp" alt="Logo" width={1200} height={300}/>
+      </div> */}
     </header>
   );
 }

@@ -7,7 +7,8 @@ function ClubsBar() {
       {/* {Array.from({ length: 18 }).map((_, i) => (
         <div key={i} className="club-logo">LOGO</div>
       ))} */}
-      <img src="/images/clubs.png" alt="Clubs" width={1150} height={300} />
+      {/* <img src="/images/top_5_europe.jpg" alt="Clubs" width={1150} height={20} /> */}
+      <img src="/images/top-55.webp" alt="player image" style={{width: "100%", height: "50%", border: "2px solid crimson"}} />
     </div>
   );
 }

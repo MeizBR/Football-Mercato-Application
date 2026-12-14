@@ -1,0 +1,7 @@
+docker compose run --rm certbot certonly \
+  --webroot \
+  -w /var/www/certbot \
+  -d meirizio.duckdns.org \
+  --email mayezbr9@gmail.com \
+  --agree-tos \
+  --no-eff-email

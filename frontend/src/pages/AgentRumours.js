@@ -59,6 +59,29 @@ function AgentRumours() {
     };
   }, []);
 
+  // Theme management
+  const [theme, setTheme] = useState(() => {
+    try {
+      return localStorage.getItem("meirizio-theme") || "light";
+    } catch {
+      return "light";
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("meirizio-theme", theme);
+    } catch {
+      // Theme still works for the current session.
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme(current =>
+      current === "light" ? "dark" : "light"
+    );
+  };
+
   // Calculate statistics dynamically
   const stats = useMemo(() => ({
     total: rumours.length,
@@ -212,7 +235,7 @@ function AgentRumours() {
       {/* <Navbar /> */}
       <ClubsBar />
 
-      <main className="rumours-page">
+      <main className={`rumours-page ${theme === "dark" ? "dark-mode" : ""}`}>
 
         {/* PAGE HEADER */}
         <section className="rumours-hero">
@@ -232,9 +255,23 @@ function AgentRumours() {
             </p>
           </div>
 
-          <div className="hero-status">
-            <span className="status-dot"></span>
-            AI MONITORING ACTIVE
+          <div className="hero-actions">
+
+            <div className="hero-status">
+              <span className="status-dot"></span>
+              AI MONITORING ACTIVE
+            </div>
+
+            <button
+              className="theme-toggle"
+              onClick={toggleTheme}
+              aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+              aria-pressed={theme === "dark"}
+            >
+              <span>{theme === "light" ? "🌙" : "☀️"}</span>
+              <span>{theme === "light" ? "Dark Mode" : "Light Mode"}</span>
+            </button>
+
           </div>
         </section>
 

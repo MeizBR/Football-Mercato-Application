@@ -12,11 +12,17 @@
   --rumour-green: #16a36a;
   --rumour-orange: #ed9b32;
 
+  --text-primary: #142033;
+  --text-secondary: #778397;
+  --input-bg: #ffffff;
+  --surface-secondary: #f7f9fc;
+
   min-height: 80vh;
   padding: 35px 5%;
   background: var(--rumour-bg);
   color: var(--rumour-dark);
   font-family: inherit;
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
 /* HERO */
@@ -1036,3 +1042,451 @@
     }
 }
 
+
+
+/* =========================================
+   MEIRIZIO - THEME TOGGLE
+========================================= */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.09);
+  color: white;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #48cb91;
+  transform: translateY(-2px);
+}
+
+.theme-toggle span:first-child {
+  font-size: 16px;
+}
+
+/* =========================================
+   DARK THEME VARIABLES
+========================================= */
+
+.rumours-page.dark-mode {
+  --rumour-bg: #0b1220;
+  --rumour-card: #141e2e;
+  --rumour-dark: #e6edf7;
+  --rumour-muted: #91a0b5;
+  --rumour-border: #263449;
+
+  --text-primary: #e6edf7;
+  --text-secondary: #91a0b5;
+  --input-bg: #101a2a;
+  --surface-secondary: #101a2a;
+
+  background: var(--rumour-bg);
+  color: var(--text-primary);
+
+  color-scheme: dark;
+}
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.dark-mode .stat-card {
+  background: var(--rumour-card);
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .stat-card h2 {
+  color: #edf3fc;
+}
+
+.dark-mode .stat-icon {
+  background: #173a32;
+  color: #4bd49a;
+}
+
+/* =========================================
+   SEARCH & FILTERS
+========================================= */
+
+.dark-mode .search-box {
+  background: var(--input-bg);
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .search-box input {
+  color: var(--text-primary);
+}
+
+.dark-mode .search-box input::placeholder {
+  color: #718198;
+}
+
+.dark-mode .search-box > span {
+  color: #91a0b5;
+}
+
+.dark-mode .search-box button {
+  color: #91a0b5;
+}
+
+.dark-mode .rumours-toolbar select {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .rumours-toolbar select option {
+  background: #141e2e;
+  color: #e6edf7;
+}
+
+/* =========================================
+   RESULTS HEADER
+========================================= */
+
+.dark-mode .rumours-results-header h2 {
+  color: #edf3fc;
+}
+
+.dark-mode .results-tag {
+  background: #153a30;
+  color: #58d69e;
+}
+
+/* =========================================
+   RUMOUR CARDS
+========================================= */
+
+.dark-mode .rumour-card {
+  background: var(--rumour-card);
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .rumour-card:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.dark-mode .player-image-container {
+  background: #202c3e;
+}
+
+.dark-mode .player-information h3 {
+  color: #f1f5fb;
+}
+
+.dark-mode .current-club {
+  color: #91a0b5;
+}
+
+.dark-mode .current-club strong {
+  color: #d6e0ef;
+}
+
+.dark-mode .interested-clubs > span {
+  color: #91a0b5;
+}
+
+.dark-mode .club-chip {
+  background: #202d40;
+  color: #cbd6e5;
+  border-color: #34445b;
+}
+
+.dark-mode .rumour-date {
+  color: #8797ad;
+}
+
+.dark-mode .rumour-tag {
+  background: #173b31;
+  color: #5bd7a0;
+}
+
+/* =========================================
+   TRANSFER DETAILS
+========================================= */
+
+.dark-mode .transfer-details {
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .transfer-detail > span {
+  color: #91a0b5;
+}
+
+.dark-mode .transfer-detail strong {
+  color: #e3ebf7;
+}
+
+.dark-mode .transfer-detail:first-child strong {
+  color: #4bd49a;
+}
+
+.dark-mode .transfer-detail .status-text {
+  color: #e9ae57;
+}
+
+/* =========================================
+   PROBABILITY
+========================================= */
+
+.dark-mode .section-heading h4 {
+  color: #e6edf7;
+}
+
+.dark-mode .section-heading > span {
+  color: #4bd49a;
+}
+
+.dark-mode .probability-label {
+  color: #9aa9bd;
+}
+
+.dark-mode .probability-label strong {
+  color: #e6edf7;
+}
+
+.dark-mode .probability-track {
+  background: #29374a;
+}
+
+/* =========================================
+   LATEST REPORT
+========================================= */
+
+.dark-mode .rumour-summary {
+  background: #101a2a;
+  border-left-color: #536b84;
+}
+
+.dark-mode .summary-label {
+  color: #91a0b5;
+}
+
+.dark-mode .rumour-summary p {
+  color: #bdc9d9;
+}
+
+/* =========================================
+   AI FEEDBACK
+========================================= */
+
+.dark-mode .agent-feedback {
+  background: #112b26;
+  border-color: #245342;
+}
+
+.dark-mode .agent-icon {
+  background: #1c5140;
+  color: #75e4b0;
+}
+
+.dark-mode .agent-header h4 {
+  color: #a7ebc9;
+}
+
+.dark-mode .agent-header > div:nth-child(2) span {
+  color: #8bb8a3;
+}
+
+.dark-mode .priority-badge.high {
+  background: #174a36;
+  color: #8ae6b3;
+}
+
+.dark-mode .priority-badge.medium {
+  background: #49381e;
+  color: #f4c779;
+}
+
+.dark-mode .priority-badge.low,
+.dark-mode .priority-badge.normal {
+  background: #29374a;
+  color: #bdc9d9;
+}
+
+.dark-mode .agent-decision span {
+  color: #9bb8a8;
+}
+
+.dark-mode .agent-decision strong {
+  color: #61dba4;
+}
+
+.dark-mode .agent-feedback > p,
+.dark-mode .agent-reason p {
+  color: #b6d2c2;
+}
+
+.dark-mode .agent-reason {
+  border-color: #285543;
+}
+
+.dark-mode .agent-reason strong {
+  color: #a7ebc9;
+}
+
+/* =========================================
+   EXPANDABLE ANALYSIS
+========================================= */
+
+.dark-mode .analysis-toggle {
+  background: #141e2e;
+  border-color: var(--rumour-border);
+  color: #dce6f4;
+}
+
+.dark-mode .analysis-toggle:hover {
+  background: #1c2a3d;
+}
+
+.dark-mode .analysis-toggle span:last-child {
+  color: #4bd49a;
+}
+
+.dark-mode .detailed-analysis {
+  background: #101a2a;
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .analysis-block h4 {
+  color: #e0e9f5;
+}
+
+.dark-mode .analysis-block p,
+.dark-mode .analysis-block li {
+  color: #a6b5c9;
+}
+
+.dark-mode .monitoring-badge {
+  background: #183a50;
+  color: #7dd3fc;
+}
+
+/* =========================================
+   SOURCES
+========================================= */
+
+.dark-mode .sources-block {
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .source-item {
+  background: #172438;
+  border-color: #304158;
+}
+
+.dark-mode .source-item:hover {
+  border-color: #22a16b;
+}
+
+.dark-mode .source-item strong {
+  color: #e0e9f5;
+}
+
+.dark-mode .source-item div span {
+  color: #91a0b5;
+}
+
+.dark-mode .source-reliability {
+  background: #173b31;
+  color: #61dba4;
+}
+
+.dark-mode .report-dates {
+  border-color: var(--rumour-border);
+  color: #8293aa;
+}
+
+/* =========================================
+   DATE RANGE
+========================================= */
+
+.dark-mode .date-range-panel {
+  background: var(--rumour-card);
+  border-color: var(--rumour-border);
+}
+
+.dark-mode .date-range-heading h3 {
+  color: #e6edf7;
+}
+
+.dark-mode .date-range-heading p {
+  color: #91a0b5;
+}
+
+.dark-mode .date-input-group label {
+  color: #91a0b5;
+}
+
+.dark-mode .date-input-group input {
+  background: #101a2a;
+  color: #e6edf7;
+  border-color: #34445b;
+  color-scheme: dark;
+}
+
+.dark-mode .date-input-group input:focus {
+  border-color: #36bd85;
+}
+
+.dark-mode .date-range-separator,
+.dark-mode .date-range-hint {
+  color: #91a0b5;
+}
+
+.dark-mode .clear-date-button,
+.dark-mode .clear-filters-button {
+  color: #58d69e;
+}
+
+/* =========================================
+   LOADING / EMPTY / ERROR
+========================================= */
+
+.dark-mode .rumours-message {
+  background: var(--rumour-card);
+  border-color: var(--rumour-border);
+  color: #a6b5c9;
+}
+
+.dark-mode .rumours-message h3 {
+  color: #e6edf7;
+}
+
+.dark-mode .loading-spinner {
+  border-color: #263449;
+  border-top-color: #36bd85;
+}
+
+/* =========================================
+   RESPONSIVE THEME TOGGLE
+========================================= */
+
+@media (max-width: 650px) {
+  .hero-actions {
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .theme-toggle {
+    padding: 10px 14px;
+  }
+}
